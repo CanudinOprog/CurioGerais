@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeraiCuriosidades</title>
+    <link rel="stylesheet" href="curioGerais.css">
+</head>
+<body>
+    <!-- título e slogan movidos para dentro do conteúdo principal -->
+    <aside class="sidebar">
+        <h3>Categorias</h3>
+        <ul id="categoriaList" class="categoria-list">
+          <!-- categorias serão inseridas aqui -->
+        </ul>
+        <div class="sidebar-actions">
+          <button id="btnAleatorio">Aleatória</button>
+        </div>
+    </aside>
+
+    <main id="conteudo">
+        <header class="page-header">
+            <div class="title-text">
+                <h1 id="titulo">CurioGerais</h1>
+                <h2 id="slogan">Conhecimento rápido e interessante</h2>
+            </div>
+        </header>
+        <div id="curiosidadeContainer" class="card">
+
+            <div class="news-header">
+                <span class="news-category" id="curiosidadeCategoria"></span>
+                <span class="news-date" id="curiosidadeData"></span>
+            </div>
+            <h1 id="curiosidadeTitulo" class="news-title"></h1>
+            <h2 id="curiosidadeSubtitulo" class="news-subtitle"></h2>
+            <div class="news-meta">
+                <span class="news-author" id="curiosidadeAutor"></span>
+            </div>
+            <div class="news-content">
+                <p id="curiosidadeTexto"></p>
+            </div>
+        </div>
+        <div class="controls">
+            <button id="btnAnterior">Anterior</button>
+            <button id="btnProximo">Próxima</button>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 CurioGerais. Todos os direitos reservados. | Desenvolvido com ❤️ para amantes do conhecimento</p>
+    </footer>
+
+    <script src="curiosidades.js"></script>
+</body>
+</html>
